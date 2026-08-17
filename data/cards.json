@@ -1,0 +1,5 @@
+[
+  { "id":"AC-00028", "type":"employee-serving", "name":"Muhammad Akram", "designation":"Proof Reader", "cnic":"35202-2315649-2", "organization":"Provincial Assembly of the Punjab", "issueDate":"2025-10-09", "expiryDate":"2027-09-27", "status":"active", "photo":"" },
+  { "id":"AC-00254", "type":"press", "name":"Zain Dilawaiz", "designation":"Reporter", "cnic":"31105-8479629-3", "organization":"Press Times", "issueDate":"2026-03-15", "expiryDate":"2027-03-15", "status":"active", "photo":"" },
+  { "id":"AC-00316", "type":"visitor", "name":"Ayesha Khan", "designation":"Visitor", "cnic":"35202-5400416-1", "organization":"Speaker’s Box", "issueDate":"2026-08-12", "expiryDate":"2026-08-12", "status":"active", "photo":"" }
+]
